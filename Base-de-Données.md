@@ -1,0 +1,1 @@
+Ci-dessous, des image du schéma de base de données.
