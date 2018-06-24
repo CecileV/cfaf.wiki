@@ -1,12 +1,10 @@
 # Pré-requis
-## Pré-requis de Laravel 5.5
 - PHP >= 7.0.0
 - OpenSSL PHP Extension
 - PDO PHP Extension
 - Mbstring PHP Extension
 - Tokenizer PHP Extension
 - XML PHP Extension
-## Pré-requis du Projet
 - Base de données MySQL
 
 # Installation de Laravel
