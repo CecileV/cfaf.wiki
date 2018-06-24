@@ -6,10 +6,10 @@
 - Tokenizer PHP Extension
 - XML PHP Extension
 - Base de données MySQL
+- Git connecté à GitHub
 
 # Installation de Laravel
-- Installez Git et lié le à votre GitHub.
-- Clonez le projet depuis le GitHub.
+- Clonez le projet depuis GitHub.
 - Installez Composer [https://getcomposer.org/download/](https://getcomposer.org/download/) sur le projet ou en global.
 - Vérifiez que votre Composer fonctionne.
 - Lancez `composer install` pour récupérer tous les paquets nécessaires au fonctionnement du projet.
